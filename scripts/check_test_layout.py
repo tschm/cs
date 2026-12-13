@@ -21,9 +21,10 @@ layout:
 ``test_notebook_sharpe.py`` is such an integration test: it executes *all* the
 experiment notebooks end-to-end and asserts their Sharpe ratios, so it has no
 single source module and is allow-listed rather than treated as an orphan.
-``test_rhiza_packaging.py`` is a template test: it arrives via the rhiza SYNC
-action and checks the declared-vs-installed package version, so it mirrors no
-notebook of this project either.
+``test_rhiza_packaging.py`` and ``test_rhiza_imports.py`` are template tests:
+they arrive via the rhiza SYNC action and check the declared-vs-installed package
+version and that every package module imports on a bare install, so they mirror
+no notebook of this project either.
 
 Unlike the bundled checker this gate is deliberately file-level only. The project
 exercises its classes (e.g. ``optimize.Experiment``) through plain pytest
@@ -58,7 +59,7 @@ INTEGRATION_TESTS = {"test_notebook_sharpe.py", "test_doctests.py"}
 
 # Test files that flow down from the rhiza template (SYNC action) and therefore
 # mirror no notebook of this project.
-TEMPLATE_TESTS = {"test_rhiza_packaging.py"}
+TEMPLATE_TESTS = {"test_rhiza_packaging.py", "test_rhiza_imports.py"}
 
 # Tests for this folder's own gate scripts. They mirror ``scripts/<name>.py``
 # rather than a notebook, so the reverse check below would otherwise report them
