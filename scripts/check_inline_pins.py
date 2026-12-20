@@ -13,7 +13,7 @@ the pre-commit hook of the same name:
 
     python3 scripts/check_inline_pins.py
 
-Uses only the standard library so it can run anywhere Python 3.11+ is present.
+Uses only the standard library so it can run anywhere Python 3.12+ is present.
 """
 
 from __future__ import annotations

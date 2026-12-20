@@ -22,7 +22,7 @@ opens the door to deeper insights into the strategy.
 
 ### 📋 Prerequisites
 
-- Python 3.11+
+- Python 3.12+
 - [uv](https://docs.astral.sh/uv/) — `make` installs it into `./bin` if it is missing.
 - A POSIX shell. macOS and Linux have one by default.
 
