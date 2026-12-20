@@ -5,10 +5,262 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com),
 and entries are generated from [Conventional Commits](https://www.conventionalcommits.org).
 
+## [1.2.4] - 2026-12-20
+
+### Bug Fixes
+- *(optimize)* Resolve rhiza-quality findings #461–#464
+- Bump polars to 1.43.2
+- Allow-list the template-supplied packaging test in the layout gate
+- Close the four /rhiza:quality findings (#511-#514)
+- Close the four /rhiza:quality findings (#516-#519)
+- Run the new scripts/ hooks in prek-provisioned environments
+- Close the two /rhiza:quality findings (#521-#522)
+- Keep the layout-gate doctest free of platform path separators
+- Name the missing price CSV instead of raising a polars traceback (#524)
+- Drop mkdocs nav entries for notebooks the book never builds
+- Bump the notebook PEP 723 marimo pins to 0.24.0
+- Replace dead pages-build-deployment badge
+- Point rhiza-task marimo_folder at book/marimo/notebooks
+- *(deptry)* Declare the helper modules as first-party
+- Exempt scipy from license scan (bundled GCC runtime text false positive) (#572)
+
+### Documentation
+- Add a paper measuring what the five CTA refinements buy
+- Display the selection-bias formula and the grid expression
+- Remove stale template docs
+- Drop Jupyter Book leftovers and describe the zensical site build
+- Add the exported marimo notebooks to the mkdocs nav
+- *(readme)* Document the notebooks/helpers layout and current make targets
+
+### Dependencies
+- *(deps)* Bump polars to 1.42.1 in Experiment notebook headers
+- *(deps)* Sync notebook marimo pins to 0.23.13
+- *(deps)* Sync notebook inline pins with uv.lock
+- *(deps)* Sync notebook PEP 723 pins with uv.lock
+- *(deps)* Sync notebook PEP 723 pins with uv.lock
+- *(deps)* Sync notebook inline polars pin to uv.lock
+- *(deps)* Sync notebook PEP 723 pins with the jquantstats bump
+- *(deps)* Sync notebook PEP 723 pins with the marimo/polars bump
+- *(deps)* Sync notebook PEP 723 pins with the marimo 0.25.0 bump
+- *(deps)* Sync notebook PEP 723 pins with the marimo 0.25.1 / jquantstats 0.12.0 bump
+- *(deps)* Sync notebook PEP 723 pins with the jquantstats 0.13.0 bump
+- *(deps)* Sync notebook PEP 723 pins with the marimo 0.25.2 / jquantstats 0.13.1 bump
+- *(deps)* Use rhiza's downstream dependabot config (#566)
+
+### Maintenance
+- Chore(deps)(deps): bump polars in the python-dependencies group
+- Bump rhiza to v1.0.1
+- Apply rhiza sync v1.0.1
+- Chore(deps)(deps): bump the github-actions group with 12 updates
+- Chore(deps)(deps): bump marimo in the python-dependencies group
+- Bump rhiza to v1.1.1
+- Apply rhiza sync v1.1.1
+- Extract DCC helpers in Experiment5 to cut cell complexity (#468)
+- Bump rhiza to v1.1.2
+- Apply rhiza sync v1.1.2
+- Bump rhiza to v1.1.3
+- Apply rhiza sync v1.1.3
+- De-duplicate DCC math and cut build_exp5 complexity
+- Drop rhiza-tools tooling from make targets
+- Normalize .rhiza/template.yml (repository/ref notation, legal templates)
+- Sync .rhiza with template v1.1.3
+- Chore(deps)(deps): bump the python-dependencies group with 5 updates
+- Remove rhiza benchmark and mutation workflows
+- Remove the 'readme' make target from rhiza.mk
+- Remove .rhiza/make.d/releasing.mk
+- Address quality-scorecard follow-up issues (#482–#487)
+- Bump rhiza to v1.2.1
+- Apply rhiza sync v1.2.1
+- Type-check Experiment notebooks and drop sys.path hack (#483, #490)
+- Chore(deps)(deps): bump the python-dependencies group with 3 updates
+- Chore(deps)(deps): bump the github-actions group with 13 updates
+- Chore(deps)(notebooks): bump polars to 1.43.0 and tinycta to 0.14.0
+- *(pyproject)* Declare explicit Python version classifiers
+- *(pyproject)* Drop License classifiers in favour of SPDX (PEP 639)
+- *(pyproject)* Drop License classifiers in favour of SPDX (PEP 639)
+- Chore(deps)(deps): bump the python-dependencies group with 3 updates
+- Chore(deps)(deps): bump docker/login-action in the github-actions group
+- Bump rhiza to v1.2.5
+- Apply rhiza sync v1.2.5
+- Drop the lint dependency group
+- Chore(deps)(deps): bump the python-dependencies group across 1 directory with 2 updates
+- Chore(deps)(deps): bump the github-actions group with 3 updates
+- Chore(deps)(deps): bump the python-dependencies group across 1 directory with 3 updates
+- Remove .rhiza/.cfg.toml
+- Bump rhiza to v1.3.2
+- Apply rhiza sync v1.3.2
+- Chore(deps)(deps): bump pymdown-extensions from 10.21.3 to 11.0.1
+- Bump rhiza to v1.3.3
+- Apply rhiza sync v1.3.3
+- Chore(deps)(deps): bump the github-actions group with 2 updates
+- Bump rhiza to v1.3.4
+- Apply rhiza sync v1.3.4
+- Drop rhiza files removed upstream in v1.3.4
+- Drop redundant .rhiza/.env and .rhiza/.gitignore
+- Bump rhiza to v1.4.2
+- Apply rhiza sync v1.4.2
+- Drop the retired make layer
+- Delete the newly excluded template files
+- Restore the Makefile as a shim over rhiza-task
+- Move the make layer's settings into [tool.rhiza-task]
+- Own SECURITY.md and drop its false fuzzing claim
+- Bump rhiza to v1.5.0
+- Apply rhiza sync v1.5.0
+- Prune exclude entries the template no longer ships
+- Bump rhiza to v1.5.1
+- Apply rhiza sync v1.5.1
+- Enable the github-paper template
+- Sync the github-paper bundle
+- Bump rhiza to v1.5.2
+- Apply rhiza sync v1.5.2
+- Bump rhiza to v1.6.0
+- Apply rhiza sync v1.6.0
+- Chore(deps)(deps): bump marimo in the python-dependencies group
+- Bump rhiza to v1.7.1
+- Apply rhiza sync v1.7.1
+- Chore(deps)(deps): bump polars in the python-dependencies group
+- Bump rhiza to v1.8.0
+- Apply rhiza sync v1.8.0
+- Derive the version from the git tag with hatch-vcs
+- Tell check-wheel-contents the wheel is meant to be empty
+- Chore(deps)(deps): bump jquantstats in the python-dependencies group
+- Chore(deps)(deps): bump the python-dependencies group with 2 updates
+- Chore(deps)(deps): bump anyio from 4.13.0 to 4.14.2
+- Chore(deps)(deps): bump marimo in the python-dependencies group
+- Chore(deps)(deps): bump the python-dependencies group with 2 updates
+- Chore(deps)(deps): bump the github-actions group with 8 updates
+- Chore(deps)(deps): bump mako from 1.3.12 to 1.4.2
+- Chore(deps)(deps): bump the github-actions group with 2 updates
+- Chore(deps)(deps): bump jquantstats
+- Chore(deps)(deps): bump the github-actions group with 8 updates
+- Chore(deps)(deps): bump the python-dependencies group with 2 updates
+- Chore(deps)(deps): bump the github-actions group with 10 updates
+- Chore(deps-dev)(deps-dev): bump pytest
+- Chore(deps)(deps): bump the github-actions group with 9 updates
+- Move optimize.py and preamble.py to book/marimo/helpers
+- Chore(deps)(deps): bump the github-actions group with 8 updates
+- Update rhiza to v1.13.0 (#563)
+- Chore(deps)(deps): bump the github-actions group with 5 updates (#564)
+- Update rhiza to v1.14.0 (#567)
+- Update rhiza to v1.14.1 (#568)
+- Update rhiza to v1.14.2 (#569)
+- Update rhiza to v1.14.3 (#570)
+- Update rhiza to v1.15.0 (#571)
+- Update rhiza to v1.15.1 (#573)
+- Chore(deps)(deps): bump marimo from 0.25.2 to 0.26.0 in the python-dependencies group (#574)
+- Update rhiza to v1.15.2 (#575)
+- Chore(deps)(deps): bump marimo from 0.26.0 to 0.26.1 in the python-dependencies group (#576)
+- Update rhiza to v1.15.3 (#577)
+- Drop support for Python 3.11 (#578)
+
+### Other Changes
+- Merge pull request #458 from tschm/rhiza_v1.0.1
+- Merge branch 'main' into dependabot/uv/python-dependencies-b140fbb980
+- Merge pull request #457 from tschm/dependabot/uv/python-dependencies-b140fbb980
+- Merge pull request #459 from tschm/dependabot/github_actions/github-actions-7f72baea22
+- Merge pull request #460 from tschm/dependabot/uv/python-dependencies-2c121c46b4
+- Merge pull request #465 from tschm/fix/rhiza-quality-findings
+- Merge branch 'main' into rhiza_v1.1.1
+- Merge pull request #466 from tschm/rhiza_v1.1.1
+- Merge pull request #467 from tschm/rhiza_v1.1.2
+- Merge branch 'main' into fix/468-dcc-complexity
+- Merge pull request #469 from tschm/fix/468-dcc-complexity
+- Merge pull request #470 from tschm/rhiza_v1.1.3
+- Merge pull request #474 from tschm/fix/optimize-complexity-dedup
+- Merge pull request #475 from tschm/dependabot/uv/python-dependencies-e42ba3c005
+- Merge branch 'main' into chore/normalize-template-yml
+- Merge pull request #476 from tschm/chore/normalize-template-yml
+- Merge branch 'main' into chore/remove-rhiza-tools-tooling
+- Merge pull request #477 from tschm/chore/remove-rhiza-tools-tooling
+- Merge pull request #478 from tschm/chore/remove-rhiza-workflows
+- Merge pull request #481 from tschm/chore/remove-readme-target
+- Merge pull request #479 from tschm/chore/remove-releasing-mk
+- Merge pull request #488 from tschm/rhiza_v1.2.1
+- Merge branch 'main' into chore/quality-scorecard-followups
+- Merge pull request #489 from tschm/chore/quality-scorecard-followups
+- Merge pull request #491 from tschm/chore/address-open-issues-483-490
+- Merge pull request #492 from tschm/dependabot/github_actions/github-actions-69be5b337d
+- Merge branch 'main' into dependabot/uv/python-dependencies-0000792753
+- Merge pull request #493 from tschm/dependabot/uv/python-dependencies-0000792753
+- Merge pull request #494 from tschm/chore/python-version-classifiers
+- Merge pull request #495 from tschm/dependabot/github_actions/github-actions-dee7dd5463
+- Merge branch 'main' into dependabot/uv/python-dependencies-29595d289c
+- Merge pull request #496 from tschm/dependabot/uv/python-dependencies-29595d289c
+- Merge pull request #498 from tschm/rhiza_v1.2.5_20260730
+- Show the coverage badge in the README
+- Merge pull request #499 from tschm/coverage-badge
+- Merge pull request #503 from tschm/fix/polars-1.43.2
+- Merge branch 'main' into chore/drop-lint-group
+- Merge pull request #502 from tschm/chore/drop-lint-group
+- Merge branch 'main' into dependabot/github_actions/github-actions-908328dd72
+- Merge pull request #500 from tschm/dependabot/github_actions/github-actions-908328dd72
+- Merge branch 'main' into dependabot/uv/python-dependencies-0ac8870ef5
+- Merge branch 'main' into dependabot/uv/python-dependencies-504de0fb6f
+- Merge pull request #505 from tschm/dependabot/uv/python-dependencies-504de0fb6f
+- Merge branch 'main' into dependabot/uv/python-dependencies-0ac8870ef5
+- Merge pull request #504 from tschm/dependabot/uv/python-dependencies-0ac8870ef5
+- Merge pull request #507 from tschm/chore/remove-rhiza-cfg-toml
+- Merge pull request #506 from tschm/rhiza_v1.3.2_20260805
+- Merge pull request #508 from tschm/dependabot/uv/pymdown-extensions-11.0.1
+- Merge pull request #510 from tschm/rhiza_v1.3.3_20260811
+- Merge pull request #509 from tschm/dependabot/github_actions/github-actions-a607513d76
+- Merge pull request #515 from tschm/fix/quality-findings-511-514
+- Merge pull request #520 from tschm/fix/quality-findings-516-519
+- Merge pull request #523 from tschm/fix/quality-findings-521-522
+- Merge pull request #525 from tschm/fix/524-missing-price-data-message
+- Merge pull request #526 from tschm/rhiza_v1.3.4_20260819
+- Delete .rhiza/history
+- Merge branch 'main' into tschm-patch-1
+- Merge pull request #527 from tschm/tschm-patch-1
+- Merge branch 'main' into chore/drop-rhiza-env-gitignore
+- Merge pull request #528 from tschm/chore/drop-rhiza-env-gitignore
+- Update template.yml to exclude specific paths
+- Merge pull request #529 from tschm/tschm-patch-1
+- Merge pull request #530 from tschm/rhiza_v1.4.2_20260821
+- Merge pull request #531 from tschm/chore/retire-fuzzing
+- Merge pull request #532 from tschm/rhiza_v1.5.0_20260822
+- Merge pull request #533 from tschm/chore/prune-dead-excludes
+- Merge pull request #534 from tschm/rhiza_v1.5.1_20260823
+- Clean up comments in template.yml
+- Merge pull request #535 from tschm/chore/enable-github-paper
+- Merge pull request #536 from tschm/docs/paper
+- Merge pull request #537 from tschm/rhiza_v1.5.2_20260824
+- Merge pull request #539 from tschm/fix/book-nav-dangling-notebook-entries
+- Merge branch 'main' into rhiza_v1.6.0_20260824
+- Merge pull request #538 from tschm/rhiza_v1.6.0_20260824
+- Merge pull request #541 from tschm/dependabot/uv/python-dependencies-e4ce9b1641
+- Merge pull request #542 from tschm/fix/readme-pages-badge
+- Merge pull request #543 from tschm/rhiza_v1.7.1_20260830
+- Merge pull request #544 from tschm/dependabot/uv/python-dependencies-28c8620904
+- Merge pull request #545 from tschm/rhiza_v1.8.0_20260907
+- Merge pull request #546 from tschm/dynamic-versioning
+- Merge pull request #547 from tschm/dependabot/uv/python-dependencies-c2e77f449b
+- Merge pull request #548 from tschm/dependabot/uv/python-dependencies-54ee5f093e
+- Merge pull request #549 from tschm/dependabot/uv/anyio-4.14.2
+- Merge pull request #550 from tschm/dependabot/uv/python-dependencies-0578291323
+- Merge pull request #551 from tschm/dependabot/github_actions/github-actions-8d0a0dc0a1
+- Merge branch 'main' into dependabot/uv/python-dependencies-d832539d22
+- Merge pull request #552 from tschm/dependabot/uv/python-dependencies-d832539d22
+- Merge pull request #553 from tschm/dependabot/uv/mako-1.4.2
+- Merge pull request #554 from tschm/dependabot/github_actions/github-actions-b2576794da
+- Merge pull request #555 from tschm/dependabot/github_actions/github-actions-2f8814aa64
+- Merge branch 'main' into dependabot/uv/python-dependencies-d808645268
+- Merge pull request #556 from tschm/dependabot/uv/python-dependencies-d808645268
+- Merge pull request #557 from tschm/dependabot/github_actions/github-actions-45f9c04dbd
+- Merge branch 'main' into dependabot/uv/python-dependencies-d3cd9f454a
+- Merge pull request #558 from tschm/dependabot/uv/python-dependencies-d3cd9f454a
+- Merge pull request #559 from tschm/dependabot/uv/python-dependencies-625ba24d0e
+- Merge pull request #560 from tschm/dependabot/github_actions/github-actions-a829c6b0e4
+- Merge pull request #561 from tschm/fix/marimo-folder
+- Merge pull request #562 from tschm/dependabot/github_actions/github-actions-2f4d3494a7
+
 ## [1.2.3] - 2026-06-29
 
 ### Documentation
 - Fix README Python prerequisite to 3.11+
+
+### Dependencies
+- *(deps)* Bump marimo to 0.23.10 in experiment notebooks
 
 ### Maintenance
 - Chore(deps)(deps): bump the github-actions group with 8 updates
@@ -17,6 +269,7 @@ and entries are generated from [Conventional Commits](https://www.conventionalco
 - Chore(deps)(deps): bump the python-dependencies group with 3 updates
 - Chore(deps)(deps): bump the github-actions group with 4 updates
 - Sync notebook inline pins with uv.lock
+- Bump rhiza to v1.0.0
 - Apply rhiza sync v1.0.0
 
 ### Other Changes
@@ -43,6 +296,7 @@ and entries are generated from [Conventional Commits](https://www.conventionalco
 - Merge pull request #452 from tschm/rhiza_v1.0.0
 - Merge branch 'main' into quality/address-453-454-455
 - Merge pull request #456 from tschm/quality/address-453-454-455
+- Bump version 1.2.2 → 1.2.3
 
 ## [1.2.2] - 2026-06-17
 
@@ -101,19 +355,31 @@ and entries are generated from [Conventional Commits](https://www.conventionalco
 - Downgrade polars constraint after 1.41.0 yanked from PyPI
 - Align pyproject.toml with rhiza test requirements
 
+### Dependencies
+- *(deps)* Bump jquantstats to 0.9.0 and update lock file
+
 ### Maintenance
+- Chore(deps)(deps): bump the python-dependencies group with 2 updates
 - Chore(deps)(deps): bump the python-dependencies group with 3 updates
+- Bump Rhiza template to v0.10.9
 - Sync Rhiza template to v0.10.9
 - Update rhiza template config and ignore notebook HTML outputs
 - Restore template files and update lock after rhiza sync
+- Bump rhiza template to v0.11.0
 - Sync with rhiza v0.11.0
+- Bump rhiza template to v0.13.3
 - Sync with rhiza v0.13.3
+- Bump rhiza to v0.15.1
 - Apply rhiza sync v0.15.1
+- Bump rhiza to v0.15.2
 - Apply rhiza sync v0.15.2
 - Chore(deps)(deps): bump the github-actions group with 7 updates
 - Chore(deps)(deps): bump the python-dependencies group with 4 updates
+- Bump rhiza to v0.15.3
 - Apply rhiza sync v0.15.3
+- Bump rhiza to v0.17.0
 - Apply rhiza sync v0.17.0
+- Bump rhiza to v0.18.4
 - Apply rhiza sync v0.18.4
 - Add pip dependabot entry for .rhiza/requirements
 - Chore(deps)(deps): bump the github-actions group with 8 updates
@@ -121,6 +387,7 @@ and entries are generated from [Conventional Commits](https://www.conventionalco
 - Chore(deps)(deps): bump the github-actions group with 9 updates
 - Chore(deps)(deps): bump the python-dependencies group with 2 updates
 - Chore(deps)(deps): bump starlette from 1.0.0 to 1.0.1
+- Bump rhiza to v0.18.8
 - Refactor CI workflows and expand test coverage for rhiza v0.18.8
 
 ### Other Changes
@@ -171,6 +438,7 @@ and entries are generated from [Conventional Commits](https://www.conventionalco
 - *(notebooks)* Replace per-column loops with pl.all() and pl.from_numpy across all experiments
 
 ### Dependencies
+- *(deps)* Bump python-dotenv
 - *(deps)* Add jquantstats 0.8.2 dependency
 - *(deps)* Remove cvxsimulator dependency
 - *(deps)* Add tinycta==0.9.5 dependency
@@ -183,6 +451,7 @@ and entries are generated from [Conventional Commits](https://www.conventionalco
 ### Maintenance
 - Prepare rhiza sync infrastructure
 - Sync with rhiza template v0.9.5
+- Bump Rhiza template to v0.10.2
 - Sync Rhiza template to v0.10.2
 - Chore(deps)(deps): bump the python-dependencies group with 4 updates
 - Add mkdocs.yml based on docs/mkdocs-base.yml
@@ -222,6 +491,8 @@ and entries are generated from [Conventional Commits](https://www.conventionalco
 - *(notebooks)* Replace pandas with polars in Experiment3
 - *(notebooks)* Use analytical oscillator scaling from Experiment3 in Experiment4 and Experiment5
 - *(notebooks)* Integrate TinyCTA vol_adj in Experiment3, remove custom filter function, and update Sharpe ratios in tests
+- *(notebooks)* Bump tinycta to 0.12.1 in Experiment3, Experiment4, and Experiment5
+- Bump tinycta to 0.12.1 in pyproject.toml and uv.lock
 - *(notebooks)* Replace custom osc with tinycta.osc and bump tinycta to 0.12.2
 - *(notebooks)* Replace local osc/returns_adjust with tinycta in Experiment4 and Experiment5
 - *(notebooks)* Make f an Expr->Expr function in Experiment1 and Experiment2
@@ -243,7 +514,6 @@ and entries are generated from [Conventional Commits](https://www.conventionalco
 - Replace inline Sharpe ratio calculation with portfolio.stats.sharpe()
 - Sync uv.lock
 - Remove commented-out Docker config from dependabot.yml
-- Chore(deps)(deps): bump the python-dependencies group with 2 updates
 
 ### Other Changes
 - Remove the README from make.d
