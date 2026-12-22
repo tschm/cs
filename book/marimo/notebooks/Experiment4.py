@@ -2,10 +2,10 @@
 # requires-python = ">=3.12"
 # dependencies = [
 #     "marimo==0.26.1",
-#     "numpy==2.4.6",
+#     "numpy==2.5.5",
 #     "plotly==6.9.0",
 #     "polars==1.44.2",
-#     "jquantstats==0.13.1",
+#     "jquantstats==0.13.2",
 #     "tinycta==0.14.0"
 # ]
 #
