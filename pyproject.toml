@@ -11,10 +11,10 @@ license = "MIT"
 license-files = ["LICENSE"]
 dependencies = [
     "marimo>=0.26.1",
-    "numpy>=2.4.6",
+    "numpy>=2.5.5",
     "polars>=1.44.2",
     "plotly>=6.9.0",
-    "jquantstats>=0.13.1",
+    "jquantstats>=0.13.2",
     "tinycta>=0.14.0",
     "optuna>=4.9.0",
 ]
