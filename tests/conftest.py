@@ -19,6 +19,14 @@ HELPERS_DIR = (Path(__file__).resolve().parents[1] / "book" / "marimo" / "helper
 if str(HELPERS_DIR) not in sys.path:
     sys.path.insert(0, str(HELPERS_DIR))
 
+# The template's tests/test_rhiza_imports.py names modules relative to the configured
+# source folder (``helpers.optimize``, ``notebooks.Experiment1``) and expects that folder
+# to be importable, as it is for an installed package. The cs wheel is empty on purpose,
+# so put the folder on sys.path here. Appended, so it cannot shadow an installed package.
+SOURCE_DIR = (Path(__file__).resolve().parents[1] / "book" / "marimo").resolve()
+if str(SOURCE_DIR) not in sys.path:
+    sys.path.append(str(SOURCE_DIR))
+
 # The repo-local gate scripts are standalone stdlib modules, not a package, so
 # they need the same treatment to be importable by their unit tests.
 SCRIPTS_DIR = (Path(__file__).resolve().parents[1] / "scripts").resolve()
