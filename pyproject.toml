@@ -12,7 +12,9 @@ license-files = ["LICENSE"]
 dependencies = [
     "marimo>=0.26.1",
     "numpy>=2.5.5",
-    "polars>=1.44.2",
+    # polars 1.x installs on Python 3.15 but is broken there: its Series methods detect
+    # empty stubs by bytecode, miss them on 3.15 and silently return None. Fixed in 2.0.
+    "polars>=2.0.0",
     "plotly>=6.9.0",
     "jquantstats>=0.13.2",
     "tinycta>=0.14.0",
@@ -26,6 +28,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Topic :: Scientific/Engineering :: Mathematics",
     "Topic :: Office/Business :: Financial",
     "Topic :: Software Development :: Libraries :: Python Modules",
