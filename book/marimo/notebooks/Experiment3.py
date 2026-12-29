@@ -6,7 +6,7 @@
 #     "plotly==6.9.0",
 #     "polars==2.2.0",
 #     "jquantstats==0.13.2",
-#     "tinycta==0.14.0"
+#     "tinycta==0.14.1"
 # ]
 #
 # [tool.ty.environment]
