@@ -73,7 +73,7 @@ def header_pins(notebook: Path) -> dict[str, str]:
         {'polars': '1.43.2', 'numpy': '2.4.6'}
     """
     pins: dict[str, str] = {}
-    for line in notebook.read_text().splitlines():
+    for line in notebook.read_text(encoding="utf-8").splitlines():
         # Stop at the PEP 723 terminator unconditionally. The opening fence is
         # ``# /// script``, which never equals HEADER_END, so the first bare
         # ``# ///`` is always the end of the header. Guarding this break on
